@@ -8,7 +8,11 @@ add_subdirectory(change-namespace)
 add_subdirectory(clang-doc)
 add_subdirectory(clang-query)
 add_subdirectory(clang-move)
+
+if ( NOT MINGW )
 add_subdirectory(clangd)
+endif()
+
 add_subdirectory(include-fixer)
 add_subdirectory(pp-trace)
 add_subdirectory(tool-template)
